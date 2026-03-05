@@ -95,7 +95,7 @@
 								"type": "array",
 								"items": {
 									"type": "string",
-									"enum": ["OpenMenu", "EntityViewer", "ResourceManager", "CodeExecuter", "OneSyncBlip", "GameModifier", "CoordsTool"],
+									"enum": ["OpenMenu", "EntityViewer", "ResourceManager", "CodeExecuter", "OneSyncBlip", "GameModifier", "CoordsTool", "BoneViewer"],
 									"description": "The permissions for this group."
 								}
 							}
